@@ -1,0 +1,41 @@
+body {
+    font-family: Arial;
+    background: #111;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.quiz-container {
+    background: #222;
+    padding: 20px;
+    width: 400px;
+    border-radius: 10px;
+}
+
+.choice {
+    display: block;
+    width: 100%;
+    margin: 8px 0;
+    padding: 10px;
+    cursor: pointer;
+}
+.alert{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: green;
+}
+.nextbtn{
+    display: none;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    margin-left: 225px;
+    margin-top: 10px;
+    color: blue;
+    fill: aquamarine;
+
+}
